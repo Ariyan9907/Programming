@@ -1,7 +1,7 @@
 package com.src.arrays;
 import java.util.*;
 
-public class ArrayProblems {
+public class ArrayProblems { 
 	public static int findLong(int arr[]) {
 		int max=Integer.MIN_VALUE;
 		int sec=Integer.MIN_VALUE;

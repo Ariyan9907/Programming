@@ -57,14 +57,48 @@ public class NumberProblem {
 			n=n/2;
 		}
 		
-		return s;
+		return s; 
+	}
+	
+	public static boolean checkOddEven(int n) {
+//		while(n>1) {
+//			n=n-2;
+//			
+//		}
+//		System.out.println(n);
+//		if(n==1) {
+//			return false;
+//		}
+//		
+//		return true;
+		
+		if((n&1)==0) {
+			return true;
+		}
+		return false;
+	}
+	
+	public static void fibAgain(int n) {
+		int a=0;
+		int b=1;
+		
+		System.out.print(a+" "+b+" ");
+		
+		for(int i=3;i<=n;i++) {
+			int c=a+b;
+			
+			System.out.print(c+" ");
+			a=b;
+			b=c;
+			
+		}
 	}
 
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		int a=sc.nextInt();
 		
-		System.out.println(DecToBin(a));
+		fibAgain(a);
 		
 
 	}
